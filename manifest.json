@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Google Photos s0 Redirect",
+  "version": "1.0.0",
+  "description": "Redirects Google Photos usercontent URLs with size params to s0-no-gm (original resolution).",
+  "permissions": ["declarativeNetRequest"],
+  "host_permissions": [
+    "*://*.usercontent.google.com/*",
+    "*://photos.google.com/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "ruleset_default", "enabled": true, "path": "rules_default.json" },
+	  { "id": "ruleset_thumbnails", "enabled": false, "path": "rules_thumbnails.json" }
+    ]
+  }
+}
